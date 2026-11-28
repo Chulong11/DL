@@ -11,3 +11,6 @@ matplotlib>=3.8
 # PowerPoint generation
 python-pptx>=1.0
 Pillow>=10.0
+
+# Word report generation
+python-docx>=1.2
