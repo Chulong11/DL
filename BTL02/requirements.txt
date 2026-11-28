@@ -1,0 +1,12 @@
+# Deep learning và xử lý ảnh
+torch
+torchvision
+
+# Xử lý, phân tích và trực quan hóa dữ liệu
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+pillow
+tqdm

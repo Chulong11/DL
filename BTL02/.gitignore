@@ -1,0 +1,13 @@
+# Môi trường và cache Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Dataset và tensor sinh từ pipeline (dung lượng lớn)
+data/**/*.csv
+data/processed/
+*.pt
+*.pth
+
+# File tạm của quá trình chuẩn bị dữ liệu
+*.tmp

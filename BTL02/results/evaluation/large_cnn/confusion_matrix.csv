@@ -1,0 +1,8 @@
+true/predicted,Angry,Disgust,Fear,Happy,Sad,Surprise,Neutral
+Angry,226,3,65,16,101,5,75
+Disgust,15,14,11,2,10,0,3
+Fear,44,5,226,24,133,30,66
+Happy,10,1,15,760,39,10,44
+Sad,18,0,51,27,344,4,150
+Surprise,8,1,75,29,11,265,27
+Neutral,8,1,25,30,98,2,462

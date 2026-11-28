@@ -1,0 +1,152 @@
+{
+  "training": {
+    "num_samples": 28709,
+    "image_tensor_shape": [
+      28709,
+      1,
+      48,
+      48
+    ],
+    "label_tensor_shape": [
+      28709
+    ],
+    "one_hot_tensor_shape": [
+      28709,
+      7
+    ],
+    "pixel_min": 0,
+    "pixel_max": 255,
+    "pixel_mean": 129.4743,
+    "pixel_std": 65.0273,
+    "class_distribution": {
+      "Angry": {
+        "count": 3995,
+        "percentage": 13.9155
+      },
+      "Disgust": {
+        "count": 436,
+        "percentage": 1.5187
+      },
+      "Fear": {
+        "count": 4097,
+        "percentage": 14.2708
+      },
+      "Happy": {
+        "count": 7215,
+        "percentage": 25.1315
+      },
+      "Sad": {
+        "count": 4830,
+        "percentage": 16.824
+      },
+      "Surprise": {
+        "count": 3171,
+        "percentage": 11.0453
+      },
+      "Neutral": {
+        "count": 4965,
+        "percentage": 17.2942
+      }
+    }
+  },
+  "validation": {
+    "num_samples": 3589,
+    "image_tensor_shape": [
+      3589,
+      1,
+      48,
+      48
+    ],
+    "label_tensor_shape": [
+      3589
+    ],
+    "one_hot_tensor_shape": [
+      3589,
+      7
+    ],
+    "pixel_min": 0,
+    "pixel_max": 255,
+    "pixel_mean": 128.981,
+    "pixel_std": 65.006,
+    "class_distribution": {
+      "Angry": {
+        "count": 467,
+        "percentage": 13.012
+      },
+      "Disgust": {
+        "count": 56,
+        "percentage": 1.5603
+      },
+      "Fear": {
+        "count": 496,
+        "percentage": 13.82
+      },
+      "Happy": {
+        "count": 895,
+        "percentage": 24.9373
+      },
+      "Sad": {
+        "count": 653,
+        "percentage": 18.1945
+      },
+      "Surprise": {
+        "count": 415,
+        "percentage": 11.5631
+      },
+      "Neutral": {
+        "count": 607,
+        "percentage": 16.9128
+      }
+    }
+  },
+  "testing": {
+    "num_samples": 3589,
+    "image_tensor_shape": [
+      3589,
+      1,
+      48,
+      48
+    ],
+    "label_tensor_shape": [
+      3589
+    ],
+    "one_hot_tensor_shape": [
+      3589,
+      7
+    ],
+    "pixel_min": 0,
+    "pixel_max": 255,
+    "pixel_mean": 129.0829,
+    "pixel_std": 65.3515,
+    "class_distribution": {
+      "Angry": {
+        "count": 491,
+        "percentage": 13.6807
+      },
+      "Disgust": {
+        "count": 55,
+        "percentage": 1.5325
+      },
+      "Fear": {
+        "count": 528,
+        "percentage": 14.7116
+      },
+      "Happy": {
+        "count": 879,
+        "percentage": 24.4915
+      },
+      "Sad": {
+        "count": 594,
+        "percentage": 16.5506
+      },
+      "Surprise": {
+        "count": 416,
+        "percentage": 11.591
+      },
+      "Neutral": {
+        "count": 626,
+        "percentage": 17.4422
+      }
+    }
+  }
+}

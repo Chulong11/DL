@@ -1,0 +1,14 @@
+{
+  "num_samples": 3589,
+  "test_loss": 0.9718081951141357,
+  "accuracy": 0.6400111317634583,
+  "macro_precision": 0.6357623623725489,
+  "macro_recall": 0.5659489648968906,
+  "macro_f1": 0.5846446352797008,
+  "weighted_precision": 0.6552125210747798,
+  "weighted_recall": 0.6400111451657844,
+  "weighted_f1": 0.6386754268271422,
+  "model_name": "LARGE_CNN",
+  "checkpoint_epoch": 18,
+  "device": "cpu"
+}

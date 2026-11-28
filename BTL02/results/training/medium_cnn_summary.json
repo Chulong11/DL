@@ -1,0 +1,21 @@
+{
+  "model_name": "MEDIUM_CNN",
+  "device": "cpu",
+  "trainable_parameters": 72471,
+  "completed_epochs": 50,
+  "best_epoch": 40,
+  "monitor": "val_loss",
+  "best_metrics": {
+    "epoch": 40,
+    "learning_rate": 0.001,
+    "train_loss": 0.9847791877164624,
+    "train_accuracy": 0.631718276498659,
+    "val_loss": 1.034260510518113,
+    "val_accuracy": 0.6179994427417108,
+    "val_macro_f1": 0.542342438541458
+  },
+  "elapsed_seconds": 1732.78,
+  "checkpoint_path": "/home/ndluan/baitap/DL/repo/BTL02/models/medium_cnn_best.pt",
+  "history_path": "/home/ndluan/baitap/DL/repo/BTL02/results/training/medium_cnn_history.csv",
+  "curves_path": "/home/ndluan/baitap/DL/repo/BTL02/plots/training/medium_cnn_training_curves.png"
+}
